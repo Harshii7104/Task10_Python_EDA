@@ -1,0 +1,8 @@
+Task 10 – EDA & Outlier Detection Findings
+
+1. Dataset contains 506 rows and 14 columns.
+2. No missing values were found.
+3. Data distribution shows slight skewness.
+4. Outliers were detected using the IQR method.
+5. Outliers were removed for better analysis.
+6. Strong correlation observed between RM and MEDV.
